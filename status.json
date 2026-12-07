@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-06T02:39:29.341Z",
+  "updated": "2026-12-07T02:36:57.253Z",
   "models": {
     "gemini-3.5-flash-lite": {
       "accuracy": 1,
-      "medianMs": 1169,
-      "lastRun": "2026-12-06T02:39:29.341Z",
-      "okRuns": 4,
+      "medianMs": 1524,
+      "lastRun": "2026-12-07T02:36:57.253Z",
+      "okRuns": 5,
       "failRuns": 0,
-      "lastOk": "2026-12-06T02:39:29.341Z"
+      "lastOk": "2026-12-07T02:36:57.253Z"
     },
     "gemini-3.1-flash-lite": {
       "accuracy": 1,
-      "medianMs": 1030,
-      "lastRun": "2026-12-06T02:39:29.341Z",
-      "okRuns": 5,
+      "medianMs": 888,
+      "lastRun": "2026-12-07T02:36:57.253Z",
+      "okRuns": 6,
       "failRuns": 0,
-      "lastOk": "2026-12-06T02:39:29.341Z"
+      "lastOk": "2026-12-07T02:36:57.253Z"
     },
     "gemini-flash-lite-latest": {
       "accuracy": 1,
-      "medianMs": 1001,
-      "lastRun": "2026-12-06T02:39:29.341Z",
-      "okRuns": 1,
+      "medianMs": 1037,
+      "lastRun": "2026-12-07T02:36:57.253Z",
+      "okRuns": 2,
       "failRuns": 0,
-      "lastOk": "2026-12-06T02:39:29.341Z"
+      "lastOk": "2026-12-07T02:36:57.253Z"
     },
     "gemini-flash-latest": {
       "accuracy": 0,
       "medianMs": 0,
-      "lastRun": "2026-12-06T02:39:29.341Z",
+      "lastRun": "2026-12-07T02:36:57.253Z",
       "okRuns": 0,
-      "failRuns": 46,
+      "failRuns": 47,
       "lastOk": null,
       "gone": false,
       "note": "fejl"
@@ -38,9 +38,9 @@
     "gemini-2.5-flash": {
       "accuracy": 0,
       "medianMs": 0,
-      "lastRun": "2026-12-06T02:39:29.341Z",
+      "lastRun": "2026-12-07T02:36:57.253Z",
       "okRuns": 0,
-      "failRuns": 47,
+      "failRuns": 48,
       "lastOk": null,
       "gone": true,
       "note": "findes ikke (404)"
@@ -48,36 +48,38 @@
     "gemini-2.5-flash-lite": {
       "accuracy": 0,
       "medianMs": 0,
-      "lastRun": "2026-12-06T02:39:29.341Z",
+      "lastRun": "2026-12-07T02:36:57.253Z",
       "okRuns": 0,
-      "failRuns": 47,
+      "failRuns": 48,
       "lastOk": null,
       "gone": true,
       "note": "findes ikke (404)"
     },
     "gemini-3.5-flash": {
       "accuracy": 1,
-      "medianMs": 1368,
-      "lastRun": "2026-12-06T02:39:29.341Z",
-      "okRuns": 1,
+      "medianMs": 1221,
+      "lastRun": "2026-12-07T02:36:57.253Z",
+      "okRuns": 2,
       "failRuns": 0,
-      "lastOk": "2026-12-06T02:39:29.341Z"
+      "lastOk": "2026-12-07T02:36:57.253Z"
     },
     "gemini-omni-1.1-flash": {
       "okRuns": 0,
       "failRuns": 0,
       "accuracy": 0,
       "medianMs": 0,
-      "lastRun": "2026-12-06T02:39:29.341Z",
+      "lastRun": "2026-12-07T02:36:57.253Z",
       "note": "bremset"
     }
   },
   "config": {
     "version": 1,
-    "updated": "2026-12-06T02:39:29.341Z",
+    "updated": "2026-12-07T02:36:57.253Z",
     "models": [
       "gemini-3.5-flash-lite",
-      "gemini-3.1-flash-lite"
+      "gemini-3.1-flash-lite",
+      "gemini-flash-lite-latest",
+      "gemini-3.5-flash"
     ],
     "blocked": [
       "gemini-2.5-flash",
