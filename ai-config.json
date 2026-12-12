@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-12-11T02:33:29.190Z",
+  "updated": "2026-12-12T02:30:27.272Z",
   "models": [
     "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
     "gemini-flash-lite-latest"
   ],
   "blocked": [
